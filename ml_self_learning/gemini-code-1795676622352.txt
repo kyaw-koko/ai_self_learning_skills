@@ -1,6 +1,0 @@
-ai-self-learning-skills/
-├── README.md
-├── mathematical-thinking/
-│   └── SKILL.md
-└── machine-learning-mentor/
-    └── SKILL.md

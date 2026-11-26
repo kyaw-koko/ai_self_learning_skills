@@ -1,0 +1,1 @@
+| **Machine Learning Mentor** | Everyday analogies, slogans နဲ့ practical exercises တွေကနေတစ်ဆင့် ML ကို self-study လုပ်ရန် | [`./machine-learning-mentor`](./machine-learning-mentor/SKILL.md) |
